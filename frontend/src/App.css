@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Dark mode */
+.dark {
+  background-color: #1a1a1a;
+  color: white;
+}
